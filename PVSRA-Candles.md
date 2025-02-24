@@ -1,5 +1,3 @@
-# PVSRA Candles
-
 ## Introduction
 
 PVSRA stands for **P**rice, **V**olume, **S**upport and **R**esistance **A**nalysis.
