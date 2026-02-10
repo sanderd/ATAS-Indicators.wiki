@@ -35,3 +35,6 @@ Each timeframe group (4H, Daily, Monday, Weekly, Monthly, Quarterly, Yearly) has
 - **Mid**
 ## Level Colors
 Each timeframe group has its own configurable color.
+## Known Issues
+
+- Some indicators (such as DOM Levels) are always rendered on top, which can cause key levels to be obscured or not visible.
